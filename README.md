@@ -99,7 +99,7 @@ A complete **Multi-Tenant SaaS Inventory & Stock Tracking System** built with PH
 ### Step 1: Clone or Download
 
 ```bash
-git clone https://github.com/yourusername/SplashInventory.git
+git clone https://github.com/ahmedsaadawi13/SplashInventory.git
 cd SplashInventory
 ```
 
@@ -626,8 +626,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## Support
 
 For issues and questions:
-- GitHub Issues: https://github.com/yourusername/SplashInventory/issues
-- Email: support@splashinventory.com
+- GitHub Issues: https://github.com/ahmedsaadawi13/SplashInventory/issues
+- Email: ahmed.sha3ban13@gmail.com
 
 ## Contributing
 
