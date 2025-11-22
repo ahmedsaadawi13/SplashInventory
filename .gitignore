@@ -1,0 +1,28 @@
+# SplashInventory - Git Ignore
+
+# Environment
+.env
+
+# Storage
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Vendor
+vendor/
+
+# Temp
+tmp/
+temp/
